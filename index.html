@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Profile Finder</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link  rel="stylesheet"  href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header><h1><i class="fa-brands fa-github"></i>Git Profile Finder</h1></header>
+    
+    <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search user profile">
+    <button>Search</button> </div>   
+    
+    <div id="profile-container" class="hidden">
+        <div class="profile-header">
+            <img src="" alt="Profile avatar" id="avatar">
+            <div class="profile-info">
+                <h2 id="name"></h2>
+                <p id="username"></p>
+                <p id="bio"></p> <button class="profile-link">View Profile</button>
+            </div>
+        </div>        
+  
+        <div class="stats">
+           <div class="stat"> <i class="fa-solid fa-users"></i><span id="followers">followers</span></div>
+            <div class="stat"><i class="fa-solid fa-user-group"></i><span id="following">following</span></div>
+            <div class="stat"><i class="fa-solid fa-code-branch"></i><span id="repos">repositories</span></div>
+        </div>
+    </div></div>
+    <script src="script.js"></script>
+</body>
+</html>
