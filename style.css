@@ -14,6 +14,7 @@ body{
 }
 header{
     display: flex;
+    margin-top: 15px;
    margin-bottom: 30px;
     text-align: center;
     justify-content: center;
@@ -140,6 +141,43 @@ padding: 1rem;
     flex:1;
     margin-top: 1rem;
     border-radius:10px ;
+   }
+   .error-container{
+     display: none;
+        padding: 25px;
+  border-radius: 6px;
+      
+     background-color:gray;
+ 
+        border:1px solid gray;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+   }
+   #repo-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:15px;
+    margin-top: 20px;
+   }
+   .card{
+    padding: 10px;
+    border-radius:10px;
+    background-color: #444;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    cursor:pointer;
+    transition: 0.2s;
+   }
+   .card h3{
+    font-size: 15px;
+    margin:2px;
+   }
+   .repo-info{
+    display: flex;
+   gap:50px;
+    font-size: 14px;
+    margin-top: 5px;
    }
 @media (max-width:600px) {
     h1{
